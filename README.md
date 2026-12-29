@@ -5,6 +5,10 @@
   </picture>
 </a>
 
-> *"The ships hung in the sky in much the same way that bricks don't."*
+<div align="center">
+
+*"The ships hung in the sky in much the same way that bricks don't."*
 
 [Personal website](https://kushu42.github.io/) · [Blog](https://kushu42.github.io/blog)
+
+</div>
